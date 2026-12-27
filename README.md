@@ -83,16 +83,50 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 
 ## English
 
-Plans your day, researches with sources, opens apps and files, and asks before anything that can't be undone.
+- **Talk or type.** It answers by voice and in text.
+- **Plans your day** and reminds you of tasks.
+- **Researches** and shows its sources.
+- **Works on your PC:** opens apps, finds files and controls music. It asks before anything that can't be undone.
+- **Eight colour themes** and a deep focus mode.
 
-1. Download the file above and open it.
-2. If Windows says "Windows protected your PC", choose **More info**, **Run anyway**. The installer has no digital signature yet, so do this only for a file from this page.
+### Install
+
+1. Download the file at the top of this page and open it.
+2. If Windows says "Windows protected your PC", choose **More info**, then **Run anyway**. This appears because the installer has no digital signature yet, so do it only for a file from this page.
 3. Press **Install**. No administrator rights are needed.
-4. On the first page, get a free Gemini key and paste it in. Other AI services work too, with your own key.
+4. On the first page, choose **English** at the top right, get a free Gemini key and paste it in. Other AI services work too, with your own key.
 
-It answers to **Yumi** at first ("Sawatdee Yumi", "Hey Yumi", "Yumi khrap") and always to "Sonic Masters". Turn on **Settings, Voice, Wake word** to call it without a key, and pick Yumi, Sonic, Nova, Luna or **Only Sonic Masters** under **My name** there. The name above the clock is separate: type your own under **Settings, You, Name above the clock** (up to 24 letters) and press Enter; leave it empty to bring back SONICMASTERS.
+### Shortcuts
 
-The voice is Charon, a man, at first. Choose another under **Settings, Voice, Gemini voice**: Kore, Aoede and Leda are women, Charon and Puck are men. In Thai the polite ending (ค่ะ or ครับ) follows the voice.
+| Press | To |
+|---|---|
+| `Ctrl+Alt+V` | Talk; press again to stop |
+| `Ctrl+Alt+Space` | Type (`Ctrl+Alt+I` if another program uses these keys) |
+| `Ctrl+Alt+H` | Open or close the main screen |
+| `Ctrl+Alt+X` | Close every window and stop speaking |
+| `Ctrl+Alt+End` | Emergency stop, until you type `resume` |
+
+### Its name, and calling it by voice
+
+It answers to **Yumi** at first, as in "Sawatdee Yumi", "Hey Yumi" or "Yumi khrap", and always to "Sonic Masters".
+
+- **Call it by voice:** turn on **Settings, Voice, Wake word**. While it is on, the microphone listens for the name all the time, on your own PC.
+- **Change the name:** under **Settings, Voice, My name**, pick Yumi, Sonic, Nova, Luna or **Only Sonic Masters**. You can change it at any time, but you can't type a name of your own.
+- **Say a greeting or an ending with it,** such as "Hey Luna" or "Nova khrap". The short name alone doesn't wake it, so that it doesn't wake by mistake.
+- **Change the name above the clock:** type your own under **Settings, You, Name above the clock** (up to 24 letters) and press Enter. Leave it empty to bring back SONICMASTERS. This changes only what is shown, not the name it answers to.
+- To open Settings, type `settings`.
+
+### Change the speaking voice
+
+The voice is Charon, a man, at first. Choose another under **Settings, Voice, Gemini voice**. The new voice is used from your next conversation, and needs a Gemini key.
+
+| Women (Thai ending ค่ะ) | Men (Thai ending ครับ) |
+|---|---|
+| Kore, Aoede, Leda | Charon, Puck |
+
+For any other Google voice, type its name in the **Another Gemini voice** box just below.
+
+### The small sphere in the corner
 
 While nothing is happening, only a small sphere is left in the bottom right corner of the main screen.
 
@@ -100,7 +134,14 @@ While nothing is happening, only a small sphere is left in the bottom right corn
 - The window you are using stands in front of it, so a maximised window hides it. It is still running.
 - It stops turning when something covers it or fills the screen, the PC is locked, or Windows is saving the battery. It may take a second or two to stop or start again.
 
-Made and tested on Windows 11, 64-bit. Windows 10 version 2004 or newer should work but is untested. What you ask goes to the AI service you chose; your memory, tasks and keys stay on your PC.
+### Good to know
+
+- Made and tested on Windows 11, 64-bit. Windows 10 version 2004 or newer should work but is untested.
+- The program is free, but you need your own AI key. Gemini has a free tier with limits; other services may cost money.
+- What you ask goes to the AI service you chose. With the free Gemini tier, Google may use it to improve its products.
+- Your memory, tasks and keys stay on your PC, and the keys are encrypted. Don't let anyone see your key.
+- It can work without the internet, but that needs an NVIDIA graphics card and more large downloads.
+- To uninstall, go to Windows Settings, Apps.
 
 ![Deep focus](docs/deep-focus.jpg)
 
