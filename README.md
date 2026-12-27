@@ -3,7 +3,7 @@
 ผู้ช่วยบน Windows ที่คุยภาษาไทยได้ พูดหรือพิมพ์ก็ได้
 A personal assistant for Windows that you talk or type to, in Thai, English, Hindi or Hinglish.
 
-**[ดาวน์โหลด / Download: SonicMasters-Setup-1.2.5.exe](https://github.com/SonicMasters-ZSo/SonicMasters-Download/releases/download/v1.2.5/SonicMasters-Setup-1.2.5.exe)** (90 MB)
+**[ดาวน์โหลด / Download: SonicMasters-Setup-1.2.9.exe](https://github.com/SonicMasters-ZSo/SonicMasters-Download/releases/download/v1.2.9/SonicMasters-Setup-1.2.9.exe)** (90 MB)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -41,6 +41,15 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 | `Ctrl+Alt+X` | ปิดทุกหน้าต่างและหยุดพูด |
 | `Ctrl+Alt+End` | หยุดฉุกเฉิน จนกว่าจะพิมพ์ `resume` |
 
+### ชื่อเรียกและการปลุกด้วยเสียง
+
+เรียกได้ทั้ง **ยูมิ** และ **SonicMasters** เช่น "สวัสดียูมิ" "ยูมิครับ" หรือ "โซนิคมาสเตอร์"
+
+- **ปลุกด้วยเสียง** เปิดที่ หน้าตั้งค่า > เสียงพูด > **คำปลุก** ไมค์จะเปิดรอฟังบนเครื่องของคุณตลอดเวลาที่เปิดไว้
+- **เปลี่ยนชื่อ** ถ้าไม่อยากใช้ชื่อยูมิ ไปที่ หน้าตั้งค่า > เสียงพูด > **ชื่อเรียก** แล้วเลือก **Sonic Masters อย่างเดียว** เปลี่ยนกลับได้ทุกเมื่อ
+- **เปลี่ยนชื่อเหนือนาฬิกา** ไปที่ หน้าตั้งค่า > เกี่ยวกับคุณ > **ชื่อเหนือนาฬิกา** พิมพ์ชื่อที่อยากให้แสดง (ไม่เกิน 24 ตัวอักษร) แล้วกด Enter ถ้าลบจนว่างจะกลับเป็น SONICMASTERS ชื่อนี้มีผลเฉพาะที่แสดงบนจอ ไม่เปลี่ยนคำที่ใช้เรียก
+- เปิดหน้าตั้งค่าได้โดยพิมพ์ว่า `settings`
+
 ### ข้อควรรู้
 
 - ใช้กับ Windows 11 แบบ 64 บิต ส่วน Windows 10 รุ่น 2004 ขึ้นไปน่าจะใช้ได้ แต่ยังไม่ได้ทดสอบ
@@ -62,6 +71,8 @@ Plans your day, researches with sources, opens apps and files, and asks before a
 3. Press **Install**. No administrator rights are needed.
 4. On the first page, get a free Gemini key and paste it in. Other AI services work too, with your own key.
 
+It answers to **Yumi** and **Sonic Masters** ("Sawatdee Yumi", "Hey Yumi", "Sonic Masters"). Turn on **Settings, Voice, Wake word** to call it without a key, and choose **Only Sonic Masters** under **My name** there to drop Yumi. The name above the clock is separate: type your own under **Settings, You, Name above the clock** (up to 24 letters) and press Enter; leave it empty to bring back SONICMASTERS.
+
 Made and tested on Windows 11, 64-bit. Windows 10 version 2004 or newer should work but is untested. What you ask goes to the AI service you chose; your memory, tasks and keys stay on your PC.
 
 ![Deep focus](docs/deep-focus.jpg)
@@ -73,4 +84,4 @@ Based on the open source project ITACHI, under the MIT licence. Its authors did 
 
 See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [licenses](licenses/THIRD_PARTY_LICENSES.md). Provided as is, without warranty.
 
-SHA-256: `f2fc52fd7a910c737aceb142907c7530794fd50da1a511b3fd7959c40875297f`
+SHA-256: `61937af281bf92fb66704fcae4409b0b3227f027196c5b4a22dbda1405e2187f`
