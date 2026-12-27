@@ -3,7 +3,7 @@
 ผู้ช่วยบน Windows ที่คุยภาษาไทยได้ พูดหรือพิมพ์ก็ได้
 A personal assistant for Windows that you talk or type to, in Thai, English, Hindi or Hinglish.
 
-**[ดาวน์โหลด / Download: SonicMasters-Setup-1.2.9.exe](https://github.com/SonicMasters-ZSo/SonicMasters-Download/releases/download/v1.2.9/SonicMasters-Setup-1.2.9.exe)** (90 MB)
+**[ดาวน์โหลด / Download: SonicMasters-Setup-1.2.10.exe](https://github.com/SonicMasters-ZSo/SonicMasters-Download/releases/download/v1.2.10/SonicMasters-Setup-1.2.10.exe)** (90 MB)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -43,12 +43,31 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 
 ### ชื่อเรียกและการปลุกด้วยเสียง
 
-เรียกได้ทั้ง **ยูมิ** และ **SonicMasters** เช่น "สวัสดียูมิ" "ยูมิครับ" หรือ "โซนิคมาสเตอร์"
+เริ่มต้นเรียกว่า **ยูมิ** เช่น "สวัสดียูมิ" "เฮ้ยูมิ" หรือ "ยูมิครับ" และเรียก "โซนิคมาสเตอร์" ได้เสมอ
 
 - **ปลุกด้วยเสียง** เปิดที่ หน้าตั้งค่า > เสียงพูด > **คำปลุก** ไมค์จะเปิดรอฟังบนเครื่องของคุณตลอดเวลาที่เปิดไว้
-- **เปลี่ยนชื่อ** ถ้าไม่อยากใช้ชื่อยูมิ ไปที่ หน้าตั้งค่า > เสียงพูด > **ชื่อเรียก** แล้วเลือก **Sonic Masters อย่างเดียว** เปลี่ยนกลับได้ทุกเมื่อ
+- **เปลี่ยนชื่อ** ไปที่ หน้าตั้งค่า > เสียงพูด > **ชื่อเรียก** เลือกได้จาก ยูมิ โซนิค โนวา ลูน่า หรือ **Sonic Masters อย่างเดียว** เปลี่ยนได้ทุกเมื่อ แต่พิมพ์ชื่ออื่นเองยังไม่ได้
+- **ตอนปลุกด้วยเสียง** ให้มีคำนำหรือคำลงท้ายด้วย เช่น "สวัสดีลูน่า" หรือ "โนวาครับ" พูดชื่อสั้นๆ คำเดียวจะไม่ตื่น เพื่อกันโปรแกรมตื่นเอง
 - **เปลี่ยนชื่อเหนือนาฬิกา** ไปที่ หน้าตั้งค่า > เกี่ยวกับคุณ > **ชื่อเหนือนาฬิกา** พิมพ์ชื่อที่อยากให้แสดง (ไม่เกิน 24 ตัวอักษร) แล้วกด Enter ถ้าลบจนว่างจะกลับเป็น SONICMASTERS ชื่อนี้มีผลเฉพาะที่แสดงบนจอ ไม่เปลี่ยนคำที่ใช้เรียก
 - เปิดหน้าตั้งค่าได้โดยพิมพ์ว่า `settings`
+
+### เปลี่ยนเสียงพูด
+
+เริ่มต้นเป็น Charon ซึ่งเป็นเสียงผู้ชาย เปลี่ยนได้ที่ หน้าตั้งค่า > เสียงพูด > **เสียงของ Gemini** เสียงใหม่ใช้ตั้งแต่ครั้งถัดไปที่คุย ต้องใส่คีย์ Gemini ก่อน
+
+| เสียงผู้หญิง (ลงท้ายว่า ค่ะ) | เสียงผู้ชาย (ลงท้ายว่า ครับ) |
+|---|---|
+| Kore, Aoede, Leda | Charon, Puck |
+
+ถ้าอยากได้เสียงอื่นของ Google พิมพ์ชื่อเสียงภาษาอังกฤษในช่อง **เสียงอื่นของ Gemini** ที่อยู่ถัดลงมา
+
+### ลูกบอลเล็กมุมจอ
+
+ตอนไม่ได้ใช้งาน SonicMasters จะย่อเป็นลูกบอลเล็กที่มุมขวาล่างของจอหลัก
+
+- **คลิกหรือลากไม่ได้** คลิกแล้วจะทะลุไปโดนสิ่งที่อยู่ข้างหลัง ให้เรียกด้วยเสียง หรือกด `Ctrl+Alt+V` เพื่อพูด และ `Ctrl+Alt+H` เพื่อเปิดหน้าจอหลัก
+- **โปรแกรมที่ใช้อยู่จะอยู่หน้าลูกบอล** ถ้าขยายโปรแกรมเต็มหน้าจอจะมองไม่เห็นลูกบอล แต่ SonicMasters ยังทำงานอยู่
+- **หยุดหมุนเองเพื่อประหยัดเครื่อง** เมื่อมีหน้าต่างบังมิด มีโปรแกรมเต็มจอ ล็อกเครื่อง หรือเปิดโหมดประหยัดแบตเตอรี่ อาจใช้เวลา 1-2 วินาทีกว่าจะหยุดหรือหมุนต่อ
 
 ### ข้อควรรู้
 
@@ -71,7 +90,15 @@ Plans your day, researches with sources, opens apps and files, and asks before a
 3. Press **Install**. No administrator rights are needed.
 4. On the first page, get a free Gemini key and paste it in. Other AI services work too, with your own key.
 
-It answers to **Yumi** and **Sonic Masters** ("Sawatdee Yumi", "Hey Yumi", "Sonic Masters"). Turn on **Settings, Voice, Wake word** to call it without a key, and choose **Only Sonic Masters** under **My name** there to drop Yumi. The name above the clock is separate: type your own under **Settings, You, Name above the clock** (up to 24 letters) and press Enter; leave it empty to bring back SONICMASTERS.
+It answers to **Yumi** at first ("Sawatdee Yumi", "Hey Yumi", "Yumi khrap") and always to "Sonic Masters". Turn on **Settings, Voice, Wake word** to call it without a key, and pick Yumi, Sonic, Nova, Luna or **Only Sonic Masters** under **My name** there. The name above the clock is separate: type your own under **Settings, You, Name above the clock** (up to 24 letters) and press Enter; leave it empty to bring back SONICMASTERS.
+
+The voice is Charon, a man, at first. Choose another under **Settings, Voice, Gemini voice**: Kore, Aoede and Leda are women, Charon and Puck are men. In Thai the polite ending (ค่ะ or ครับ) follows the voice.
+
+While nothing is happening, only a small sphere is left in the bottom right corner of the main screen.
+
+- It can't be clicked or moved; a click goes through to what is behind it. Call it by voice, or press `Ctrl+Alt+V` to talk and `Ctrl+Alt+H` for the main screen.
+- The window you are using stands in front of it, so a maximised window hides it. It is still running.
+- It stops turning when something covers it or fills the screen, the PC is locked, or Windows is saving the battery. It may take a second or two to stop or start again.
 
 Made and tested on Windows 11, 64-bit. Windows 10 version 2004 or newer should work but is untested. What you ask goes to the AI service you chose; your memory, tasks and keys stay on your PC.
 
@@ -84,4 +111,4 @@ Based on the open source project ITACHI, under the MIT licence. Its authors did 
 
 See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [licenses](licenses/THIRD_PARTY_LICENSES.md). Provided as is, without warranty.
 
-SHA-256: `61937af281bf92fb66704fcae4409b0b3227f027196c5b4a22dbda1405e2187f`
+SHA-256: `c26abfb9ca58ec891048a19c9a7752056fe8b1a53598eb27301224afe827a2d6`
