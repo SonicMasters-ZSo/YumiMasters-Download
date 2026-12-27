@@ -3,7 +3,7 @@
 ผู้ช่วยบน Windows ที่คุยภาษาไทยได้ พูดหรือพิมพ์ก็ได้
 A personal assistant for Windows that you talk or type to, in Thai, English, Hindi or Hinglish.
 
-**[ดาวน์โหลด / Download: SonicMasters-Setup-1.2.10.exe](https://github.com/SonicMasters-ZSo/SonicMasters-Download/releases/download/v1.2.10/SonicMasters-Setup-1.2.10.exe)** (90 MB)
+**[ดาวน์โหลด / Download: SonicMasters-Setup-1.2.11.exe](https://github.com/SonicMasters-ZSo/SonicMasters-Download/releases/download/v1.2.11/SonicMasters-Setup-1.2.11.exe)** (90 MB)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -111,4 +111,4 @@ Based on the open source project ITACHI, under the MIT licence. Its authors did 
 
 See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [licenses](licenses/THIRD_PARTY_LICENSES.md). Provided as is, without warranty.
 
-SHA-256: `c26abfb9ca58ec891048a19c9a7752056fe8b1a53598eb27301224afe827a2d6`
+SHA-256: `4b4f35c6ca193d437978ec67d606a646d9f6130bd58d0a333010357a02098d69`
