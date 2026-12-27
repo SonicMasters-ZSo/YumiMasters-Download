@@ -9,7 +9,7 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 
 **ดูคลิปวิธีติดตั้งและใช้งาน (1:50 นาที) / Watch how to install and use it (Thai, 1:50)**
 
-[![ดูคลิปบน YouTube / Watch on YouTube](docs/demo.jpg)](https://youtu.be/g3wVAyKoIaI)
+[![ดูคลิปบน YouTube / Watch on YouTube](docs/demo.jpg)](https://youtu.be/BXeUjp0nrL0)
 
 ![หน้าจอหลัก / The cockpit](docs/cockpit.jpg)
 
