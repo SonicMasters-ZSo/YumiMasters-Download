@@ -3,7 +3,7 @@
 ผู้ช่วยบน Windows ที่คุยภาษาไทยได้ พูดหรือพิมพ์ก็ได้
 A personal assistant for Windows that you talk or type to, in Thai, English, Hindi or Hinglish.
 
-**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.0.exe](https://github.com/SonicMasters-ZSo/SonicMasters-Download/releases/download/v1.3.0/YumiMasters-Setup-1.3.0.exe)** (90 MB)
+**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.0.exe](https://github.com/SonicMasters-ZSo/YumiMasters-Download/releases/download/v1.3.0/YumiMasters-Setup-1.3.0.exe)** (90 MB)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
