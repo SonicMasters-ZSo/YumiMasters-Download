@@ -1,15 +1,11 @@
-# SonicMasters
+# YumiMasters
 
 ผู้ช่วยบน Windows ที่คุยภาษาไทยได้ พูดหรือพิมพ์ก็ได้
 A personal assistant for Windows that you talk or type to, in Thai, English, Hindi or Hinglish.
 
-**[ดาวน์โหลด / Download: SonicMasters-Setup-1.2.11.exe](https://github.com/SonicMasters-ZSo/SonicMasters-Download/releases/download/v1.2.11/SonicMasters-Setup-1.2.11.exe)** (90 MB)
+**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.0.exe](https://github.com/SonicMasters-ZSo/SonicMasters-Download/releases/download/v1.3.0/YumiMasters-Setup-1.3.0.exe)** (90 MB)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
-
-**ดูคลิปวิธีติดตั้งและใช้งาน (1:50 นาที) / Watch how to install and use it (Thai, 1:50)**
-
-[![ดูคลิปบน YouTube / Watch on YouTube](docs/demo.jpg)](https://youtu.be/BXeUjp0nrL0)
 
 ![หน้าจอหลัก / The cockpit](docs/cockpit.jpg)
 
@@ -28,6 +24,8 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 3. กด **Install** ไม่ต้องใช้สิทธิ์ผู้ดูแลเครื่อง
 4. หน้าแรกให้เลือก **ไทย** ที่มุมขวาบน กด **รับคีย์ฟรี** แล้ววางคีย์ Gemini ลงในช่อง
 
+ถ้ามี **SonicMasters** (ชื่อเดิม) อยู่แล้ว เปิดไฟล์นี้ได้เลย การตั้งค่า ความจำ และคีย์จะย้ายมาให้ แล้วตัวเดิมจะถูกถอดออก
+
 ![ติดตั้ง](docs/install.jpg)
 ![ตั้งค่าครั้งแรก](docs/first-start.jpg)
 
@@ -43,12 +41,12 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 
 ### ชื่อเรียกและการปลุกด้วยเสียง
 
-เริ่มต้นเรียกว่า **ยูมิ** เช่น "สวัสดียูมิ" "เฮ้ยูมิ" หรือ "ยูมิครับ" และเรียก "โซนิคมาสเตอร์" ได้เสมอ
+เริ่มต้นเรียกว่า **ยูมิ** เช่น "สวัสดียูมิ" "เฮ้ยูมิ" หรือ "ยูมิครับ" และเรียก "ยูมิมาสเตอร์" ได้เสมอ
 
 - **ปลุกด้วยเสียง** เปิดที่ หน้าตั้งค่า > เสียงพูด > **คำปลุก** ไมค์จะเปิดรอฟังบนเครื่องของคุณตลอดเวลาที่เปิดไว้
-- **เปลี่ยนชื่อ** ไปที่ หน้าตั้งค่า > เสียงพูด > **ชื่อเรียก** เลือกได้จาก ยูมิ โซนิค โนวา ลูน่า หรือ **Sonic Masters อย่างเดียว** เปลี่ยนได้ทุกเมื่อ แต่พิมพ์ชื่ออื่นเองยังไม่ได้
+- **เปลี่ยนชื่อ** ไปที่ หน้าตั้งค่า > เสียงพูด > **ชื่อเรียก** เลือกได้จาก ยูมิ โซนิค โนวา ลูน่า หรือ **Yumi Masters อย่างเดียว** เปลี่ยนได้ทุกเมื่อ แต่พิมพ์ชื่ออื่นเองยังไม่ได้
 - **ตอนปลุกด้วยเสียง** ให้มีคำนำหรือคำลงท้ายด้วย เช่น "สวัสดีลูน่า" หรือ "โนวาครับ" พูดชื่อสั้นๆ คำเดียวจะไม่ตื่น เพื่อกันโปรแกรมตื่นเอง
-- **เปลี่ยนชื่อเหนือนาฬิกา** ไปที่ หน้าตั้งค่า > เกี่ยวกับคุณ > **ชื่อเหนือนาฬิกา** พิมพ์ชื่อที่อยากให้แสดง (ไม่เกิน 24 ตัวอักษร) แล้วกด Enter ถ้าลบจนว่างจะกลับเป็น SONICMASTERS ชื่อนี้มีผลเฉพาะที่แสดงบนจอ ไม่เปลี่ยนคำที่ใช้เรียก
+- **เปลี่ยนชื่อเหนือนาฬิกา** ไปที่ หน้าตั้งค่า > เกี่ยวกับคุณ > **ชื่อเหนือนาฬิกา** พิมพ์ชื่อที่อยากให้แสดง (ไม่เกิน 24 ตัวอักษร) แล้วกด Enter ถ้าลบจนว่างจะกลับเป็น YUMIMASTERS ชื่อนี้มีผลเฉพาะที่แสดงบนจอ ไม่เปลี่ยนคำที่ใช้เรียก
 - เปิดหน้าตั้งค่าได้โดยพิมพ์ว่า `settings`
 
 ### เปลี่ยนเสียงพูด
@@ -63,10 +61,10 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 
 ### ลูกบอลเล็กมุมจอ
 
-ตอนไม่ได้ใช้งาน SonicMasters จะย่อเป็นลูกบอลเล็กที่มุมขวาล่างของจอหลัก
+ตอนไม่ได้ใช้งาน YumiMasters จะย่อเป็นลูกบอลเล็กที่มุมขวาล่างของจอหลัก
 
 - **คลิกหรือลากไม่ได้** คลิกแล้วจะทะลุไปโดนสิ่งที่อยู่ข้างหลัง ให้เรียกด้วยเสียง หรือกด `Ctrl+Alt+V` เพื่อพูด และ `Ctrl+Alt+H` เพื่อเปิดหน้าจอหลัก
-- **โปรแกรมที่ใช้อยู่จะอยู่หน้าลูกบอล** ถ้าขยายโปรแกรมเต็มหน้าจอจะมองไม่เห็นลูกบอล แต่ SonicMasters ยังทำงานอยู่
+- **โปรแกรมที่ใช้อยู่จะอยู่หน้าลูกบอล** ถ้าขยายโปรแกรมเต็มหน้าจอจะมองไม่เห็นลูกบอล แต่ YumiMasters ยังทำงานอยู่
 - **หยุดหมุนเองเพื่อประหยัดเครื่อง** เมื่อมีหน้าต่างบังมิด มีโปรแกรมเต็มจอ ล็อกเครื่อง หรือเปิดโหมดประหยัดแบตเตอรี่ อาจใช้เวลา 1-2 วินาทีกว่าจะหยุดหรือหมุนต่อ
 
 ### ข้อควรรู้
@@ -96,6 +94,8 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 3. Press **Install**. No administrator rights are needed.
 4. On the first page, choose **English** at the top right, get a free Gemini key and paste it in. Other AI services work too, with your own key.
 
+If you have **SonicMasters**, its former name, just open this file: your settings, memory and keys come along, and the old program is removed.
+
 ### Shortcuts
 
 | Press | To |
@@ -108,12 +108,12 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 
 ### Its name, and calling it by voice
 
-It answers to **Yumi** at first, as in "Sawatdee Yumi", "Hey Yumi" or "Yumi khrap", and always to "Sonic Masters".
+It answers to **Yumi** at first, as in "Sawatdee Yumi", "Hey Yumi" or "Yumi khrap", and always to "Yumi Masters".
 
 - **Call it by voice:** turn on **Settings, Voice, Wake word**. While it is on, the microphone listens for the name all the time, on your own PC.
-- **Change the name:** under **Settings, Voice, My name**, pick Yumi, Sonic, Nova, Luna or **Only Sonic Masters**. You can change it at any time, but you can't type a name of your own.
+- **Change the name:** under **Settings, Voice, My name**, pick Yumi, Sonic, Nova, Luna or **Only Yumi Masters**. You can change it at any time, but you can't type a name of your own.
 - **Say a greeting or an ending with it,** such as "Hey Luna" or "Nova khrap". The short name alone doesn't wake it, so that it doesn't wake by mistake.
-- **Change the name above the clock:** type your own under **Settings, You, Name above the clock** (up to 24 letters) and press Enter. Leave it empty to bring back SONICMASTERS. This changes only what is shown, not the name it answers to.
+- **Change the name above the clock:** type your own under **Settings, You, Name above the clock** (up to 24 letters) and press Enter. Leave it empty to bring back YUMIMASTERS. This changes only what is shown, not the name it answers to.
 - To open Settings, type `settings`.
 
 ### Change the speaking voice
@@ -152,4 +152,4 @@ Based on the open source project ITACHI, under the MIT licence. Its authors did 
 
 See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [licenses](licenses/THIRD_PARTY_LICENSES.md). Provided as is, without warranty.
 
-SHA-256: `4b4f35c6ca193d437978ec67d606a646d9f6130bd58d0a333010357a02098d69`
+SHA-256: `48701ac697e3dcba2b6f18ef4034f0ef972cc271d23abfdf9344d8bdc75ea777`

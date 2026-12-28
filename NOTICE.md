@@ -1,6 +1,6 @@
 # Notice
 
-SonicMasters is based on the open source project ITACHI 0.9.0 (https://github.com/techgptoffical/ITACHI), copyright (c) 2026 the ITACHI project, used under the MIT licence. That project's authors did not make, check or approve this version.
+YumiMasters is based on the open source project ITACHI 0.9.0 (https://github.com/techgptoffical/ITACHI), copyright (c) 2026 the ITACHI project, used under the MIT licence. That project's authors did not make, check or approve this version.
 
 **What was changed:** the name, the icon, the wake word and the eye pattern are new. Thai was added to the speech, the commands and the screen, and so were colour themes. The original's name and its red eye patterns, which refer to a well-known character, have been taken out.
 
@@ -8,7 +8,7 @@ SonicMasters is based on the open source project ITACHI 0.9.0 (https://github.co
 
 **What it does not cover:**
 
-- The name "SonicMasters" and its use as a brand.
-- Third-party software, models and typefaces, which keep their own licences. See `licenses/THIRD_PARTY_LICENSES.md` and the texts in `licenses`.
+- The name "YumiMasters" and its use as a brand.
+- Third-party software, models and typefaces, which keep their own licences. See `docs/THIRD_PARTY_LICENSES.md` and the texts in `docs/licenses`.
 
 No footage, music, voice or sound from any anime, film or game is included.
