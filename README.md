@@ -3,7 +3,7 @@
 ผู้ช่วยบน Windows ที่คุยภาษาไทยได้ พูดหรือพิมพ์ก็ได้
 A personal assistant for Windows that you talk or type to, in Thai, English, Hindi or Hinglish.
 
-**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.1.exe](https://github.com/SonicMasters-ZSo/YumiMasters-Download/releases/download/v1.3.1/YumiMasters-Setup-1.3.1.exe)** (90 MB)
+**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.2.exe](https://github.com/SonicMasters-ZSo/YumiMasters-Download/releases/download/v1.3.2/YumiMasters-Setup-1.3.2.exe)** (90 MB)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -78,6 +78,7 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 - สิ่งที่ถามจะส่งไปยังบริการ AI ที่คุณเลือก ถ้าใช้ Gemini แบบฟรี Google อาจนำไปปรับปรุงผลิตภัณฑ์
 - ความจำ งาน และคีย์เก็บอยู่ในเครื่องของคุณ คีย์ถูกเข้ารหัส อย่าให้คนอื่นเห็นคีย์
 - ใช้แบบไม่ต่ออินเทอร์เน็ตได้ แต่ต้องมีการ์ดจอ NVIDIA และดาวน์โหลดไฟล์ขนาดใหญ่เพิ่ม
+- มีรุ่นใหม่จะแจ้งข้างลูกบอลเล็ก กด **อัปเดต** แล้วโปรแกรมติดตั้งให้เอง (ตั้งแต่ 1.3.2) โปรแกรมถาม GitHub วันละครั้งโดยไม่ส่งข้อมูลของคุณ ปิดได้ที่ หน้าตั้งค่า > เกี่ยวกับ
 - ถอนการติดตั้งได้ที่ Settings > Apps
 
 ![ตารางวันนี้ ข้อมูลตัวอย่าง](docs/today.jpg)
@@ -145,6 +146,7 @@ While nothing is happening, only a small sphere is left in the bottom right corn
 - What you ask goes to the AI service you chose. With the free Gemini tier, Google may use it to improve its products.
 - Your memory, tasks and keys stay on your PC, and the keys are encrypted. Don't let anyone see your key.
 - It can work without the internet, but that needs an NVIDIA graphics card and more large downloads.
+- From 1.3.2 it tells you beside the small sphere when there is a new version; press **Update** and it installs itself. It asks GitHub once a day and sends nothing about you. Turn it off under Settings, About.
 - To uninstall, go to Windows Settings, Apps.
 
 ![Deep focus](docs/deep-focus.jpg)
