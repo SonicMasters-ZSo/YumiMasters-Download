@@ -3,7 +3,7 @@
 ผู้ช่วยบน Windows ที่คุยภาษาไทยได้ พูดหรือพิมพ์ก็ได้
 A personal assistant for Windows that you talk or type to, in Thai, English, Hindi or Hinglish.
 
-**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.2.exe](https://github.com/SonicMasters-ZSo/YumiMasters-Download/releases/download/v1.3.2/YumiMasters-Setup-1.3.2.exe)** (90 MB)
+**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.3.exe](https://github.com/SonicMasters-ZSo/YumiMasters-Download/releases/download/v1.3.3/YumiMasters-Setup-1.3.3.exe)** (90 MB)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -158,4 +158,4 @@ Based on the open source project ITACHI, under the MIT licence. Its authors did 
 
 See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [licenses](licenses/THIRD_PARTY_LICENSES.md). Provided as is, without warranty.
 
-SHA-256: `48701ac697e3dcba2b6f18ef4034f0ef972cc271d23abfdf9344d8bdc75ea777`
+SHA-256: `3d8e1973a49621a475362130474ff471cee10d5ac192671725bfecb3e86ba685`
