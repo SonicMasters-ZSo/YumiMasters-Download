@@ -3,7 +3,7 @@
 ผู้ช่วยบน Windows ที่คุยภาษาไทยได้ พูดหรือพิมพ์ก็ได้
 A personal assistant for Windows that you talk or type to, in Thai, English, Hindi or Hinglish.
 
-**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.3.exe](https://github.com/SonicMasters-ZSo/YumiMasters-Download/releases/download/v1.3.3/YumiMasters-Setup-1.3.3.exe)** (90 MB)
+**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.4.exe](https://github.com/SonicMasters-ZSo/YumiMasters-Download/releases/download/v1.3.4/YumiMasters-Setup-1.3.4.exe)** (90 MB)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -20,6 +20,14 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 - **ค้นข้อมูล** พร้อมบอกแหล่งที่มา
 - **สั่งงานบนคอม** เปิดโปรแกรม หาไฟล์ คุมเพลง เรื่องที่ย้อนกลับไม่ได้จะถามก่อน
 - **เปลี่ยนสีได้ 8 แบบ** และมีโหมดโฟกัสลึก
+
+### ข้อควรระวังก่อนใช้
+
+- **ทำงานผิดพลาดได้** ยูมิใช้ AI จึงอาจฟังผิด ตอบผิด หรือทำงานไม่ตรงที่สั่ง รวมถึงบอกว่าทำแล้วทั้งที่ยังไม่ได้ทำ เรื่องสำคัญให้ตรวจเองทุกครั้ง
+- **อ่านก่อนกดอนุมัติ** โดยเฉพาะการลบ การส่งข้อความ หรือการซื้อของ
+- **สำรองไฟล์สำคัญไว้เสมอ** เก็บสำเนาไว้ที่อื่นก่อนให้ยูมิทำงานกับไฟล์นั้น
+- **อย่าพึ่งยูมิอย่างเดียว** ใช้แทนแพทย์ ทนาย หรือที่ปรึกษาการเงินไม่ได้ และอย่าใช้เป็นตัวเตือนเพียงอย่างเดียวในเรื่องที่พลาดไม่ได้ เช่น กินยา
+- **ไม่มีการรับประกัน** โปรแกรมนี้แจกฟรีตามสภาพ ไม่มีการรับประกัน ผู้พัฒนาไม่รับผิดชอบต่อความเสียหายจากการใช้งาน เท่าที่กฎหมายอนุญาต
 
 ### ติดตั้ง
 
@@ -92,6 +100,14 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 - **Works on your PC:** opens apps, finds files and controls music. It asks before anything that can't be undone.
 - **Eight colour themes** and a deep focus mode.
 
+### Before you use it
+
+- **It can make mistakes.** It uses AI, so it may mishear you, answer wrongly or do something other than what you asked. It may even say something is done when it isn't. Check anything important yourself.
+- **Read before you approve.** Above all when it is about deleting, sending or buying something.
+- **Keep copies of important files.** Have a copy somewhere else before you let it work on them.
+- **Don't rely on it alone.** It doesn't replace a doctor, a lawyer or a financial adviser. Don't let it be your only reminder for something you can't miss, such as medicine.
+- **No warranty.** It is free and provided as it is, without any warranty. As far as the law allows, its maker isn't liable for damage that comes from using it.
+
 ### Install
 
 1. Download the file at the top of this page and open it.
@@ -158,4 +174,4 @@ Based on the open source project ITACHI, under the MIT licence. Its authors did 
 
 See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [licenses](licenses/THIRD_PARTY_LICENSES.md). Provided as is, without warranty.
 
-SHA-256: `3d8e1973a49621a475362130474ff471cee10d5ac192671725bfecb3e86ba685`
+SHA-256: `668c9f072d40ff5ca8a33474ce6f0dc14410c9d946297f6b60fc047feabfcb29`
