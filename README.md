@@ -3,7 +3,7 @@
 ผู้ช่วยบน Windows ที่คุยภาษาไทยได้ พูดหรือพิมพ์ก็ได้
 A personal assistant for Windows that you talk or type to, in Thai, English, Hindi or Hinglish.
 
-**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.5.exe](https://github.com/SonicMasters-ZSo/YumiMasters-Download/releases/download/v1.3.5/YumiMasters-Setup-1.3.5.exe)** (90 MB)
+**[ดาวน์โหลด / Download: YumiMasters-Setup-1.3.6.exe](https://github.com/SonicMasters-ZSo/YumiMasters-Download/releases/download/v1.3.6/YumiMasters-Setup-1.3.6.exe)** (90 MB)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -18,6 +18,9 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 - **พูดหรือพิมพ์คุย** ตอบเป็นเสียงและข้อความ
 - **จัดตารางวันนี้** และเตือนงาน
 - **ค้นข้อมูล** พร้อมบอกแหล่งที่มา
+- **ถามเรื่องที่เปลี่ยนบ่อย** เช่น ราคาทองวันนี้ ยูมิค้นเว็บด้วย Google แล้วตอบ เพิ่มคำว่า "เปิดเว็บให้ด้วย" เพื่อเปิดหน้าผลค้น
+- **เตือนซ้ำได้** เช่น "เตือนประชุมทุกวันจันทร์ 9 โมงเช้า"
+- **คุม OBS** เริ่ม หยุด หรือพักการบันทึก เก็บย้อนหลัง และเปลี่ยนซีน
 - **สั่งงานบนคอม** เปิดโปรแกรม หาไฟล์ คุมเพลง เรื่องที่ย้อนกลับไม่ได้จะถามก่อน
 - **เปลี่ยนสีได้ 8 แบบ** และมีโหมดโฟกัสลึก
 
@@ -71,6 +74,14 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 
 ถ้าอยากได้เสียงอื่นของ Google พิมพ์ชื่อเสียงภาษาอังกฤษในช่อง **เสียงอื่นของ Gemini** ที่อยู่ถัดลงมา
 
+### ใช้กับ OBS
+
+- **สั่งบันทึก** พูดหรือพิมพ์ว่า "เริ่มบันทึก" "หยุดบันทึก" "พักการบันทึก" หรือ "บันทึกต่อ" ถ้า OBS ยังไม่เปิด ยูมิจะเปิดให้
+- **เปลี่ยนซีนหรือวางกล้องซ้อน** ต้องเปิดตัวควบคุมใน OBS เองครั้งเดียว ไปที่ OBS > Tools > **WebSocket Server Settings** แล้วติ๊ก **Enable WebSocket server**
+- **"เก็บย้อนหลัง"** ต้องเปิด Replay Buffer ก่อน ที่ OBS > Settings > Output > **Replay Buffer**
+- พักการบันทึกไม่ได้ ถ้าตั้งคุณภาพการบันทึกเป็น "Same as stream"
+- ยูมิไม่ลบอะไรใน OBS และไม่เริ่มสตรีมให้
+
 ### ลูกบอลเล็กมุมจอ
 
 ตอนไม่ได้ใช้งาน YumiMasters จะย่อเป็นลูกบอลเล็กที่มุมขวาล่างของจอหลัก
@@ -84,6 +95,8 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 - ใช้กับ Windows 11 แบบ 64 บิต ส่วน Windows 10 รุ่น 2004 ขึ้นไปน่าจะใช้ได้ แต่ยังไม่ได้ทดสอบ
 - ตัวโปรแกรมฟรี แต่ต้องใช้คีย์ AI ของคุณเอง Gemini มีแบบฟรีที่จำกัดปริมาณ บริการอื่นอาจเสียเงิน
 - สิ่งที่ถามจะส่งไปยังบริการ AI ที่คุณเลือก ถ้าใช้ Gemini แบบฟรี Google อาจนำไปปรับปรุงผลิตภัณฑ์
+- การค้นเว็บต้องใช้คีย์ Gemini และเสียงของ Gemini คำถามจะส่งไปที่ Google ราคาและตัวเลขที่ได้อาจไม่ตรงกันทุกครั้ง ถ้ายูมิบอกว่ายังไม่ยืนยัน ให้ดูจากหน้าเว็บเอง
+- แถบคำค้นของ Google ใต้คำตอบต้องมี Microsoft Edge WebView2 ซึ่ง Windows 11 มีมาให้แล้ว ถ้าไม่มีจะเห็นเป็นข้อความแทน
 - ความจำ งาน และคีย์เก็บอยู่ในเครื่องของคุณ คีย์ถูกเข้ารหัส อย่าให้คนอื่นเห็นคีย์
 - ใช้แบบไม่ต่ออินเทอร์เน็ตได้ แต่ต้องมีการ์ดจอ NVIDIA และดาวน์โหลดไฟล์ขนาดใหญ่เพิ่ม
 - มีรุ่นใหม่จะแจ้งข้างลูกบอลเล็ก กด **อัปเดต** แล้วโปรแกรมติดตั้งให้เอง (ตั้งแต่ 1.3.2) โปรแกรมถาม GitHub วันละครั้งโดยไม่ส่งข้อมูลของคุณ ปิดได้ที่ หน้าตั้งค่า > เกี่ยวกับ
@@ -97,6 +110,9 @@ A personal assistant for Windows that you talk or type to, in Thai, English, Hin
 - **Talk or type.** It answers by voice and in text.
 - **Plans your day** and reminds you of tasks.
 - **Researches** and shows its sources.
+- **Answers what changes often,** such as today's gold price, by searching the web with Google. Add "เปิดเว็บให้ด้วย" to open the results as well.
+- **Repeats reminders,** such as every Monday at 9.
+- **Controls OBS:** starts, stops and pauses a recording, saves the last moments and switches scenes.
 - **Works on your PC:** opens apps, finds files and controls music. It asks before anything that can't be undone.
 - **Eight colour themes** and a deep focus mode.
 
@@ -147,6 +163,14 @@ The voice is Charon, a man, at first. Choose another under **Settings, Voice, Ge
 
 For any other Google voice, type its name in the **Another Gemini voice** box just below.
 
+### With OBS
+
+- **Recording:** say or type "เริ่มบันทึก" (start), "หยุดบันทึก" (stop), "พักการบันทึก" (pause) or "บันทึกต่อ" (resume). OBS is opened if it has to be.
+- **Switching scenes or laying a camera over one** needs OBS's own remote control. Turn it on once in OBS under Tools, **WebSocket Server Settings**, **Enable WebSocket server**.
+- **Saving the last moments** ("เก็บย้อนหลัง") needs OBS's replay buffer, under Settings, Output, **Replay Buffer**.
+- OBS can't pause a recording made with the quality "Same as stream".
+- It never deletes anything in OBS and never starts a stream.
+
 ### The small sphere in the corner
 
 While nothing is happening, only a small sphere is left in the bottom right corner of the main screen.
@@ -160,6 +184,8 @@ While nothing is happening, only a small sphere is left in the bottom right corn
 - Made and tested on Windows 11, 64-bit. Windows 10 version 2004 or newer should work but is untested.
 - The program is free, but you need your own AI key. Gemini has a free tier with limits; other services may cost money.
 - What you ask goes to the AI service you chose. With the free Gemini tier, Google may use it to improve its products.
+- Searching the web needs a Gemini key and the Gemini voice, and sends your question to Google. Prices and figures can differ from one search to the next; when it says that an answer isn't confirmed, check the page yourself.
+- Google's strip of suggested searches under an answer needs Microsoft Edge WebView2, which Windows 11 has. Without it you see only the words.
 - Your memory, tasks and keys stay on your PC, and the keys are encrypted. Don't let anyone see your key.
 - It can work without the internet, but that needs an NVIDIA graphics card and more large downloads.
 - From 1.3.2 it tells you beside the small sphere when there is a new version; press **Update** and it installs itself. It asks GitHub once a day and sends nothing about you. Turn it off under Settings, About.
@@ -174,4 +200,4 @@ Based on the open source project ITACHI, under the MIT licence. Its authors did 
 
 See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [licenses](licenses/THIRD_PARTY_LICENSES.md). Provided as is, without warranty.
 
-SHA-256: `7ec8d69362911eb84dd5f4f6b35b838722cdc978e9a6edd475a7be1b8abf0355`
+SHA-256: `0ea7bf0720933adac9703444908e12ec6955465c0630f2b2523a4bcb2038c7d3`

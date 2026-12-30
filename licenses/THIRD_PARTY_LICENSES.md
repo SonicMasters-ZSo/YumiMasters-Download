@@ -14,6 +14,7 @@ Licences were read from the packages, the model pages or the repositories on 18 
 | Interop.UIAutomationClient | 10.19041.0 | MIT (c) 2019 Roman | reading and using windows |
 | C#/WinRT runtime (WinRT.Runtime.dll) | with the .NET SDK | MIT (c) Microsoft Corporation | calling Windows |
 | Windows SDK projection (Microsoft.Windows.SDK.NET.dll) | 10.0.22621.57 | Microsoft Windows SDK licence, https://aka.ms/WinSDKLicenseURL | calling Windows |
+| Microsoft Edge WebView2 SDK | 1.0.4443.33 | BSD-3-Clause (c) Microsoft Corporation, `docs/licenses/WebView2.txt`, with its own notices in `docs/licenses/WebView2-ThirdPartyNotices.txt` | Google's strip of suggested searches; the web view itself is part of Windows 11 |
 | QRCoder | 1.10.0 | MIT | phone pairing code |
 | sherpa-onnx (contains ONNX Runtime) | 2.0.4 | Apache-2.0 (ONNX Runtime 1.28.2: MIT, with its own notices in `docs/licenses/OnnxRuntime-ThirdPartyNotices.txt`) | offline voice, wake word, voice detection |
 | Anek typeface | variable | SIL OFL 1.1, `assets/fonts/Anek-OFL.txt` | all text |
